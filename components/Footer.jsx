@@ -53,7 +53,6 @@ const socialDefs = [
   { label: 'LinkedIn', key: 'li', Icon: LinkedInIcon },
   { label: 'Instagram', key: 'ig', Icon: InstagramIcon },
   { label: 'Facebook', key: 'fb', Icon: FacebookIcon },
-  { label: 'X (Twitter)', key: 'tw', Icon: XSocialIcon },
 ]
 
 export default function Footer() {
